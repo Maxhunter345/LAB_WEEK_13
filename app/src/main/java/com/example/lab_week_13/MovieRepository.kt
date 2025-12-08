@@ -1,16 +1,14 @@
-package com.example.test_lab_week_12
+package com.example.lab_week_13
 
-import androidx.lifecycle.LiveData
-import androidx.lifecycle.MutableLiveData
-import com.example.test_lab_week_12.api.MovieService
-import com.example.test_lab_week_12.model.Movie
+import com.example.lab_week_13.api.MovieService
+import com.example.lab_week_13.model.Movie
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 
 class MovieRepository(private val movieService: MovieService) {
-    private val apiKey = "4ca88981e124f732cff334fcf8b515f8"
+    private val apiKey = "dba47e71ac439caf126dfecb93e20e9d"
 
     // fetch movies from the API
     // this function returns a Flow of Movie objects
